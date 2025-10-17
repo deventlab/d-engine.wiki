@@ -8,12 +8,6 @@ All documentation has been moved to the main repository for better version contr
 
 **👉 [View Documentation](https://docs.rs/d-engine/latest/d_engine/docs/index.html)**
 
-## Why the change?
-
-- ✅ Documentation is now versioned with the code
-- ✅ Changes go through PR review process
-- ✅ Better integration with development tools
-- ✅ Local access when you clone the repository
 
 ## Quick Links
 
